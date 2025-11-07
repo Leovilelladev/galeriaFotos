@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Galeria de Fotos</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="./main.css" />
+        <meta name="theme-color" content="#5f27cd" />
+    </head>
+<body>
+<header class="site-header">
+    <h1>Galeria de Fotos</h1>
+    <button type="button" id="toggle-form" aria-expanded="false" aria-controls="form-galeria">
+        Nova imagem +
+    </button>
+</header>
+
+<form id="form-galeria" aria-hidden="true">
+    <h2>Inserir nova imagem</h2>
+    <label for="endereco-imagem-nova" class="sr-only">URL da imagem</label>
+    <input type="url" id="endereco-imagem-nova" required placeholder="URL da imagem (https://...)" />
+    <button type="submit">Adicionar</button>
+    <button type="reset" id="botao-cancelar">Cancelar</button>
+</form>
+
+<ul class="gallery" aria-live="polite">
+    <li class="card">
+        <img src="./images/foto1.jpg" alt="Pintura de um gato" loading="lazy" />
+    <div class="overlay-imagem-link">
+        <a href="./images/foto1.jpg" target="_blank" rel="noopener" title="Ver imagem em tamanho real">
+        Ver imagem em tamanho real
+        </a>
+    </div>
+    </li>
+
+    <li class="card">
+        <img src="./images/foto2.jpg" alt="Pintura de um gato" loading="lazy" />
+        <div class="overlay-imagem-link">
+            <a href="./images/foto2.jpg" target="_blank" rel="noopener" title="Ver imagem em tamanho real">
+                Ver imagem em tamanho real
+            </a>
+        </div>
+    </li>
+
+    <li class="card">
+    <img src="./images/foto3.jpg" alt="Pintura de um gato" loading="lazy" />
+    <div class="overlay-imagem-link">
+        <a href="./images/foto3.jpg" target="_blank" rel="noopener" title="Ver imagem em tamanho real">
+        Ver imagem em tamanho real
+        </a>
+    </div>
+    </li>
+</ul>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="./main.js"></script>
+</body>
+</html>
